@@ -1,0 +1,19 @@
+# App data
+task_data.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
